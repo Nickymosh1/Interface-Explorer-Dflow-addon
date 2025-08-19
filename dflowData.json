@@ -1,0 +1,1472 @@
+[
+  {
+    "id": "D0001",
+    "name": "Request Metering System Investigation",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0002",
+    "name": "Fault Resolution Report or Request for Decision on Further Action",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0003",
+    "name": "Half Hourly Advances",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0004",
+    "name": "Notification of Failure to Obtain Reading",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0005",
+    "name": "Instruction on Action",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0008",
+    "name": "Meter Advance Reconciliation Report",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0010",
+    "name": "Meter Readings",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": "D0010 or IF-041 as applicable"
+  },
+  {
+    "id": "D0011",
+    "name": "Agreement of Contractual Terms",
+    "owner": "REC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "IF-034"
+  },
+  {
+    "id": "D0012",
+    "name": "Confirmation of the Inclusion of the Metering Point in the Reading Schedules",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": "IF-033"
+  },
+  {
+    "id": "D0018",
+    "name": "Daily Profile Data Report",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "IF-022/23"
+  },
+  {
+    "id": "D0019",
+    "name": "Metering System EAC/AA Data",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0022",
+    "name": "Estimated Half Hourly Data Report",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "IF-021"
+  },
+  {
+    "id": "D0023",
+    "name": "Failed Instructions",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0028",
+    "name": "Standing Profile Data Report",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0029",
+    "name": "Standard Settlement Configuration Report",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0030",
+    "name": "Aggregated DUoS Report",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "REP-002"
+  },
+  {
+    "id": "D0036",
+    "name": "Validated Half Hourly Advances for Inclusion in Aggregated Supplier Matrix",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "IF-021"
+  },
+  {
+    "id": "D0039",
+    "name": "Daily Profile Coefficient File",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0040",
+    "name": "Aggregated Half Hour Data File",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0041",
+    "name": "Supplier Purchase Matrix Data File",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0043",
+    "name": "Supplier Deemed Take Report",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "REP-004"
+  },
+  {
+    "id": "D0051",
+    "name": "Affirmation of Half Hour Data Retrieval Method and Associated Details",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0052",
+    "name": "Affirmation of Metering System Settlement Details",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0071",
+    "name": "Customer Own Reading or Supplier Estimated Reading on Change of Supplier",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "D0010 or IF-041 as applicable"
+  },
+  {
+    "id": "D0072",
+    "name": "Instruction to Obtain Change of Supplier Reading",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0079",
+    "name": "Supplier Purchase Report",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0081",
+    "name": "Supplier Half Hourly Demand Report",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "REP-D0081"
+  },
+  {
+    "id": "D0082",
+    "name": "Supplier - Supplier Purchase Matrix Report",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0086",
+    "name": "Notification of Change of Supplier Readings",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "D0010 or IF-041 as applicable"
+  },
+  {
+    "id": "D0089",
+    "name": "Notification from MPAS of Changed Metering Point Details",
+    "owner": "REC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "IF-002"
+  },
+  {
+    "id": "D0095",
+    "name": "Non Half Hourly Data Aggregation Exception Report",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0125",
+    "name": "Confirmation of Disconnection of Supply",
+    "owner": "DCUSA",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "IF-009"
+  },
+  {
+    "id": "D0126",
+    "name": "Asset Condition Report Response / Clearance",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0131",
+    "name": "Metering Point Address Details",
+    "owner": "REC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "IF-018"
+  },
+  {
+    "id": "D0132",
+    "name": "Details of Disconnection of Supply",
+    "owner": "DCUSA",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0134",
+    "name": "Request to Change Energisation Status",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0135",
+    "name": "Asset Condition Report",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0136",
+    "name": "Report to Supplier of Possible Irregularity",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0139",
+    "name": "Confirmation or Rejection of Energisation Status Change",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": "Used alongside IF-007"
+  },
+  {
+    "id": "D0142",
+    "name": "Request for Installation or Change to a Metering System Functionality or the Removal of All Meters",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0148",
+    "name": "Notification of Change to Other Parties",
+    "owner": "REC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "IF-035"
+  },
+  {
+    "id": "D0149",
+    "name": "Notification of Mapping Details",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": "Used alongside IF-005/006"
+  },
+  {
+    "id": "D0150",
+    "name": "Non Half-hourly Meter Technical Details",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": "Used alongside IF-005/006"
+  },
+  {
+    "id": "D0151",
+    "name": "Termination of Appointment or Contract by Supplier",
+    "owner": "REC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "IF-037"
+  },
+  {
+    "id": "D0152",
+    "name": "Metering System EAC/AA Historical Data",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0153",
+    "name": "Notification of Data Aggregator Appointment and Terms",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0155",
+    "name": "Notification of Meter Operator or Data Collector Appointment and Terms",
+    "owner": "REC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "IF-031/033"
+  },
+  {
+    "id": "D0164",
+    "name": "Notification of New or Changed Interruption of Supply",
+    "owner": "DCUSA",
+    "impact": "MHHS Change (Other)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0166",
+    "name": "Distribution System Enquiry",
+    "owner": "DCUSA",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0167",
+    "name": "Response to Distribution System Enquiry",
+    "owner": "DCUSA",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0168",
+    "name": "Request for Additional/New MPAN Core(s)",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0169",
+    "name": "Allocation of New/Additional MPAN Core(s)",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0170",
+    "name": "Request for Metering System Related Details",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0171",
+    "name": "Notification of Distributor Changes to Metering Point Details",
+    "owner": "REC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "IF-018"
+  },
+  {
+    "id": "D0172",
+    "name": "Confirmation of Changes",
+    "owner": "REC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0173",
+    "name": "Token Transaction Data",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0174",
+    "name": "Issue Identity Card for Token Meter Customer",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0176",
+    "name": "Request Tariff/Debt Change on Token Meter",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0178",
+    "name": "Confirmation of Token Meter Installation",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0179",
+    "name": "Confirmation of Energisation/De-Energisation of Prepayment Meter",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0180",
+    "name": "Request to Energise/De-Energise/Shut Down Prepayment Meter",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0188",
+    "name": "Key Transaction Details",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0189",
+    "name": "Adjust Key Meter Debt/Recovery Rate at Specific Locations",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0190",
+    "name": "Issue Customer Key",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0191",
+    "name": "Request Special Visit to Read/Reset Key Meter",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0192",
+    "name": "Readings and Settings from a Token or Key Meter",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0193",
+    "name": "Confirmation of Key Meter Installation",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0194",
+    "name": "Request for Installation of Key Meter",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0202",
+    "name": "Readings and Settings from a Removed Smart Card Meter",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0203",
+    "name": "Rejection of Changes to Metering Point Details",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "IF-026"
+  },
+  {
+    "id": "D0204",
+    "name": "Selective or Full Refresh of MPAS Details",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0205",
+    "name": "Update Registration Details",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "IF-026"
+  },
+  {
+    "id": "D0209",
+    "name": "Instruction(s) to Non Half Hourly or Half Hourly Data Aggregator",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0213",
+    "name": "Advice from MPAS of Changed Metering Point Details",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0214",
+    "name": "Confirmation of Proving Tests",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0215",
+    "name": "Provision of Site Technical Details",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0216",
+    "name": "Request Installation of Token Meter",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0217",
+    "name": "Confirmation of the Registration of a Metering Point",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "IF-002, IF-001 (Recognition of COS)"
+  },
+  {
+    "id": "D0221",
+    "name": "Notification of Failure to Install or Energise Metering System",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": "Used alongside IF-007"
+  },
+  {
+    "id": "D0222",
+    "name": "Change in Customer Details",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0223",
+    "name": "Request to Install Check Meter or Carry Out Accuracy Tests",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0224",
+    "name": "Notification of Programme for Re-Certification Meter Changes",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0225",
+    "name": "Priority Services Details",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0227",
+    "name": "BSCCo Market Domain Data File",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0235",
+    "name": "Half Hourly Aggregation Exception Report",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0236",
+    "name": "Revenue Protection Service Statistical Report",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0237",
+    "name": "Notification by Revenue Protection Service of Possible Irregularity",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0238",
+    "name": "Request and Information for Revenue Protection Investigation",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0239",
+    "name": "Revenue Protection Report on Action Taken",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0242",
+    "name": "Supercustomer DUoS Daily Statement",
+    "owner": "DCUSA",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "REP-002"
+  },
+  {
+    "id": "D0260",
+    "name": "Notification from MPAS of Old Supplier Registration Details",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "IF-002"
+  },
+  {
+    "id": "D0261",
+    "name": "Rejection of Agent Appointment",
+    "owner": "REC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "IF-034"
+  },
+  {
+    "id": "D0262",
+    "name": "Rejection of Disconnection",
+    "owner": "DCUSA",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0265",
+    "name": "Line Loss Factor Data File",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "REP-005"
+  },
+  {
+    "id": "D0266",
+    "name": "Supplier Settlement Header Report",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "REP-D0266"
+  },
+  {
+    "id": "D0268",
+    "name": "Half Hourly Meter Technical Details",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0269",
+    "name": "Market Domain Data Complete Set",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "IF-047"
+  },
+  {
+    "id": "D0270",
+    "name": "Market Domain Data Incremental Set",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "IF-047"
+  },
+  {
+    "id": "D0275",
+    "name": "Validated Half Hourly Advances",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": "IF-021 used for settlement purposes"
+  },
+  {
+    "id": "D0276",
+    "name": "GSP Group Consumption Totals Report",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "REP-D0276"
+  },
+  {
+    "id": "D0277",
+    "name": "Teleswitch Contact Interval Data File",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0278",
+    "name": "Teleswitch Market Domain Data File",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "IF-047"
+  },
+  {
+    "id": "D0279",
+    "name": "Teleswitch Contact Interval Data Report File",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0280",
+    "name": "Teleswitch Contact to Register Mapping File",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0286",
+    "name": "Data Aggregation and Settlement Timetable File",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0287",
+    "name": "Annually Recalculated Researched Consumption",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0289",
+    "name": "Notification of MC/EAC/PC",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0290",
+    "name": "Instruction to Read Meter",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0291",
+    "name": "Notification of Register Readings on Change of Measurement Class coincident with Change of Supplier",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0294",
+    "name": "Confirmation of BM Unit Allocation",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "Pending implementation of CR-043"
+  },
+  {
+    "id": "D0295",
+    "name": "Rejection of BM Unit Allocation",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "Pending implementation of CR-043"
+  },
+  {
+    "id": "D0296",
+    "name": "Supplier BM Unit Report",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "REP-D0296"
+  },
+  {
+    "id": "D0297",
+    "name": "Notification of BM Unit Allocation",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "Pending implementation of CR-043"
+  },
+  {
+    "id": "D0298",
+    "name": "BM Unit Aggregated Half Hour Data File",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0299",
+    "name": "Stage 2 BM Unit Registration Data File",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "Replaced by ISD Entity 61"
+  },
+  {
+    "id": "D0300",
+    "name": "Disputed Readings or Missing Readings on Change of Supplier",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0301",
+    "name": "Erroneous Transfer Communication",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0302",
+    "name": "Notification of Customer Details",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0303",
+    "name": "Notification of Meter Operator, Supplier and Metering Assets installed / removed by the MOP to the MAP",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0304",
+    "name": "Notification of Meter Asset Provider",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": "Used alongside IF-005/IF-006"
+  },
+  {
+    "id": "D0306",
+    "name": "Request for Debt Information",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0307",
+    "name": "Debt Information",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0308",
+    "name": "Confirmation of Customer Debt Transfer",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0309",
+    "name": "Confirmation of Debt Assigned",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0310",
+    "name": "Notification of Failure to load or receive Metering System Settlement Details",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0311",
+    "name": "Notification of Old Supplier Information",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0312",
+    "name": "Notification of Meter Information to MPAS",
+    "owner": "REC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "IF-005"
+  },
+  {
+    "id": "D0313",
+    "name": "Auxiliary Meter Technical Details",
+    "owner": "REC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0314",
+    "name": "Non Half Hourly Embedded Network DUoS Report",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "REP-002A"
+  },
+  {
+    "id": "D0315",
+    "name": "Embedded Network Supercustomer DUoS Daily Statement",
+    "owner": "DCUSA",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0317",
+    "name": "Create New Green Deal Plan",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0318",
+    "name": "Response from GDCC to Distributor",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0319",
+    "name": "Request for Initial Green Deal Licensee Validation",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0320",
+    "name": "GD Provider Response to GDCC",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0321",
+    "name": "GD Provider Update to Plan Information",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0322",
+    "name": "GD Provider Update to Charging Information",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0323",
+    "name": "GD Provider Advice of Pending Green Deal",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0324",
+    "name": "Advise Green Deal Active at MPAN",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0325",
+    "name": "Green Deal Plan Information for Green Deal Licensee",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0326",
+    "name": "Green Deal Licensee Update to Bill Payer Details",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0327",
+    "name": "Request Green Deal Plan End Date Amendment",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0328",
+    "name": "Provide Remittance Details",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0329",
+    "name": "Response to Green Deal Remittance Details",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0331",
+    "name": "Update Green Deal Market Data",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0332",
+    "name": "Green Deal Licensee Request for Information",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0333",
+    "name": "Change of Green Deal Provider",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0334",
+    "name": "Request for New Green Deal MPAN Core",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0335",
+    "name": "New Green Deal Plan MPAN Core",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0336",
+    "name": "Request to Advise Bill Payer of Pending Green Deal",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0337",
+    "name": "Green Deal End Date Amendment Request to GD Provider",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0338",
+    "name": "Update to Bill Payer Details",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0339",
+    "name": "Reject Initial Plan Request",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0340",
+    "name": "MPAS Response to GDCC",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0341",
+    "name": "GD Licensee Response to GDCC",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0342",
+    "name": "Notice of Collection Cessation",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0343",
+    "name": "Response from GDCC to GD Licensee",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0344",
+    "name": "Response from GDCC to GD Provider",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0345",
+    "name": "Green Deal Licensee Notification of Erroneous Registration",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0346",
+    "name": "Notification of Erroneous Registration Status",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0347",
+    "name": "GD Remittance Processor Response to GDCC",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0350",
+    "name": "Notification of DCC Services at Metering Point",
+    "owner": "SEC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0351",
+    "name": "Rejection of Update to DCC Service Flag",
+    "owner": "SEC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0352",
+    "name": "Notification of Physical Disconnections",
+    "owner": "DCUSA",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0354",
+    "name": "Metering System Reporting Notification",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0355",
+    "name": "Metering System Reporting Confirmation",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0356",
+    "name": "Metering System Reporting Rejection",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0357",
+    "name": "Half Hourly Metered Data for EMR",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "REP-020"
+  },
+  {
+    "id": "D0362",
+    "name": "CFD Supplier Invoice Backing Data",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0363",
+    "name": "CFD Supplier Credit Cover Report",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0364",
+    "name": "CM Supplier Invoice Backing Data",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0365",
+    "name": "CFD Generator Invoice Backing Data",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0366",
+    "name": "CM Capacity Provider Invoice Backing Data",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0367",
+    "name": "Smart Meter Configuration Details",
+    "owner": "REC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0368",
+    "name": "Notification of Agreed or Cancelled Appointment With Customer",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0369",
+    "name": "Aggregated Disconnected DUoS Report",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "REP-D0369"
+  },
+  {
+    "id": "D0370",
+    "name": "Supplier Half Hourly Demand Disconnection Report",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "REP-D0370"
+  },
+  {
+    "id": "D0371",
+    "name": "Supplier - Supplier Disconnection Matrix Report",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0372",
+    "name": "Aggregated Embedded Network Disconnected DUoS Report",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "REP-003"
+  },
+  {
+    "id": "D0373",
+    "name": "GSP Group Demand Disconnection Totals Report",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "REP-D0373"
+  },
+  {
+    "id": "D0374",
+    "name": "Supplier BM Unit Demand Disconnection Report",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "REP-D0374"
+  },
+  {
+    "id": "D0375",
+    "name": "Disconnected MSIDs and Estimated Half Hourly Demand Disconnection Volumes",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0376",
+    "name": "Supplier’s Demand Disconnection Volume Data File",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "REP-003"
+  },
+  {
+    "id": "D0377",
+    "name": "Disconnection Purchase Matrix Data File",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0378",
+    "name": "BM Unit Aggregated Half Hour Demand Disconnection Data File",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "REP-003"
+  },
+  {
+    "id": "D0379",
+    "name": "Half Hourly Advances UTC",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": "IF-021 used for settlement purposes"
+  },
+  {
+    "id": "D0380",
+    "name": "Half Hourly Advances for Inclusion in Aggregated Supplier Matrix",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "IF-021"
+  },
+  {
+    "id": "D0381",
+    "name": "Metering Point Address Update",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0382",
+    "name": "Rejection Response for Request to LDSO for Site Technical Details",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0383",
+    "name": "Notification of Commissioning Information",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0384",
+    "name": "Notification of Commissioning Status",
+    "owner": "REC",
+    "impact": "MHHS Change (REC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0385",
+    "name": "Metering System Half Hourly Metered Data",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0386",
+    "name": "Manage Metering Point Relationships",
+    "owner": "REC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "IF-019"
+  },
+  {
+    "id": "D0387",
+    "name": "Metering System Half Hourly Volume Adjustments",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0388",
+    "name": "UMS Inventory",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0389",
+    "name": "UMS Response",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0390",
+    "name": "Asset Metering System Half Hourly Metered Data",
+    "owner": "BSC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0391",
+    "name": "Metered Volume History Request",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0392",
+    "name": "Invalid Metered Volume History Request",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0393",
+    "name": "Metered Volume History Acceptance",
+    "owner": "BSC",
+    "impact": "Redundant post-MHHS",
+    "related_interface": "No direct replacement IF required"
+  },
+  {
+    "id": "D0394",
+    "name": "Notification of agreed or cancelled appointment to move a customer electricity meter during a service alteration",
+    "owner": "DCUSA",
+    "impact": "MHHS Change (Other)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0395",
+    "name": "Confirmation that an electricity meter has been moved during a service alteration",
+    "owner": "DCUSA",
+    "impact": "MHHS Change (Other)",
+    "related_interface": ""
+  },
+  {
+    "id": "D0396",
+    "name": "SIP Event Completed",
+    "owner": "REC",
+    "impact": "Not Impacted - Enduring Flow",
+    "related_interface": ""
+  },
+  {
+    "id": "D0397",
+    "name": "MHHS Supplier Half Hourly Demand Report",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": "Supersedes report defined as REP-D0081 in ERI011B"
+  },
+  {
+    "id": "D0398",
+    "name": "MHHS Supplier Settlement Header Report",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": "Supersedes report defined as REP-D0266 in ERI011B"
+  },
+  {
+    "id": "D0399",
+    "name": "MHHS GSP Group Consumption Totals Report",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": "Supersedes report defined as REP-D0276 in ERI011B"
+  },
+  {
+    "id": "D0400",
+    "name": "MHHS Supplier BM Unit Report",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": "Supersedes report defined as REP-D0296 in ERI011B"
+  },
+  {
+    "id": "D0401",
+    "name": "MHHS Aggregated Disconnected DUoS Report",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": "Supersedes report defined as REP-D0369 in ERI011B"
+  },
+  {
+    "id": "D0402",
+    "name": "MHHS Supplier Half Hourly Demand Disconnection Report",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": "Supersedes report defined as REP-D0370 in ERI011B"
+  },
+  {
+    "id": "D0403",
+    "name": "MHHS GSP Group Demand Disconnection Totals Report",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": "Supersedes report defined as REP-D0373 in ERI011B"
+  },
+  {
+    "id": "D0404",
+    "name": "MHHS Supplier BM Unit Demand Disconnection Report",
+    "owner": "BSC",
+    "impact": "MHHS Change (BSC)",
+    "related_interface": "Supersedes report defined as REP-D0374 in ERI011B"
+  }
+]
